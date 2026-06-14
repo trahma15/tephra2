@@ -86,3 +86,9 @@ typedef struct {
   double min_falltime;
   double max_falltime;
 } STATS;
+
+/* added by Laura (Oct, 2014) */
+typedef struct {
+  double phi_size;
+  double content;
+} GRAIN;

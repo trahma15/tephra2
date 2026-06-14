@@ -1,3 +1,5 @@
+#include <parameters.h>
+#include <stdio.h>
 /*****************************************************************
 FUNCTION:  get_points
 DESCRIPTION:  This function reads easting northing and grain size

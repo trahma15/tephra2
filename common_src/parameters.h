@@ -44,6 +44,7 @@ extern int FIXED_WIND;
 
 /* These are now defined in config file. 
 extern int PLUME_MODEL; */
+extern int GRAIN_DATA;	/* added by Laura (Oct, 2014) */
 extern int PART_STEPS;
 extern int COL_STEPS;
 extern double TOLERANCE;
